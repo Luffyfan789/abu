@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+<title>A faceted optical lens</title>
+<defs>
+ <linearGradient id="l" x1=".1" y1="0" x2=".76" y2=".93">
+  <stop stop-color="#102d90"/><stop offset=".19" stop-color="#356ed6"/><stop offset=".44" stop-color="#83ceff"/>
+  <stop offset=".61" stop-color="#e0f9ff"/><stop offset=".78" stop-color="#83ceff"/><stop offset="1" stop-color="#356ed6"/>
+ </linearGradient>
+ <linearGradient id="m" x1="0" y1="0" x2=".3" y2="1">
+  <stop stop-color="#e0f9ff"/><stop offset=".15" stop-color="#83ceff"/><stop offset=".29" stop-color="white"/>
+  <stop offset=".43" stop-color="#356ed6"/><stop offset=".6" stop-color="#102d90"/><stop offset=".86" stop-color="#356ed6"/><stop offset="1" stop-color="#83ceff"/>
+ </linearGradient>
+ <linearGradient id="s" x1=".05" y1=".1" x2=".8" y2=".74">
+  <stop stop-color="#83ceff"/><stop offset=".24" stop-color="white"/><stop offset=".43" stop-color="#e0f9ff"/>
+  <stop offset=".7" stop-color="#83ceff"/><stop offset="1" stop-color="#356ed6"/>
+ </linearGradient>
+ <linearGradient id="d" x1=".2" y1="0" x2=".7" y2=".92">
+  <stop stop-color="#e0f9ff"/><stop offset=".24" stop-color="#83ceff"/><stop offset=".52" stop-color="#356ed6"/><stop offset="1" stop-color="#102d90"/>
+ </linearGradient>
+ <radialGradient id="o" cx=".33" cy=".22" r=".86">
+  <stop stop-color="white"/><stop offset=".24" stop-color="#e0f9ff"/><stop offset=".66" stop-color="#83ceff"/><stop offset="1" stop-color="#356ed6"/>
+ </radialGradient>
+ <radialGradient id="shadow"><stop stop-color="#356ed6" stop-opacity=".24"/><stop offset="1" stop-color="#83ceff" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="80" cy="146" rx="60" ry="9" fill="url(#shadow)"/>
+<g transform="translate(67 69) rotate(-28)">
+ <path d="M1 42h12l26 53q1 10-14 5L-2 50Z" fill="url(#d)"/>
+ <path d="M0 43h9l25 54-7 1Z" fill="url(#s)"/>
+ <path d="M10 45 33 95M3 53l16-6" stroke="white"/>
+ <ellipse cx="7" cy="1" rx="47" ry="54" fill="url(#m)"/>
+ <ellipse rx="47" ry="54" fill="url(#d)" stroke="url(#s)" stroke-width="2"/>
+ <ellipse rx="41" ry="48" fill="url(#o)" stroke="white"/>
+ <ellipse rx="34" ry="41" stroke="#fff" stroke-opacity=".72"/>
+ <path d="M-31-29Q-6-60 26-33L-40 8Q-43-15-31-29Z" fill="white" opacity=".49"/>
+ <path d="M-25 36Q14 58 39 7Q23 52-25 36Z" fill="#fff"/>
+ <path d="M-35-22Q-26-38-15-39" stroke="white" stroke-width="3" stroke-linecap="round"/>
+</g>
+</svg>

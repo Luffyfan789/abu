@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5faff">
+  <meta name="description" content="Abubakar Mohamed (Abu) studies Computer Science &amp; Mathematics at Loughborough. Explore his work in Python, simulated payments, developer tools and open source.">
+  <title>Abubakar Mohamed — Software developer</title>
+  <link rel="canonical" href="https://luffyfan789.github.io/abu/">
+  <link rel="icon" href="media/monogram.svg" type="image/svg+xml">
+  <!-- Photography, type and illustration credits are in credits.txt. -->
+  <link rel="preload" as="font" type="font/woff2" href="fonts/instrument-sans.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/instrument-serif-italic.woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="clouds.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#work">Skip to projects</a>
+  <div class="sky" aria-hidden="true" data-sky>
+    <div class="air" data-depth=".24"><img src="media/horizon.webp" srcset="media/horizon-small.webp 1080w, media/horizon.webp 2160w" sizes="100vw" width="2160" height="1594" alt="" fetchpriority="high"></div>
+    <div class="crest" data-depth=".72"><img src="media/cumuli.webp" srcset="media/cumuli-small.webp 900w, media/cumuli.webp 1840w" sizes="(max-width: 760px) 100vw, 75vw" width="1840" height="1227" alt=""></div>
+    <div class="mist" data-depth=".96"><img src="media/haze.webp" width="1340" height="893" alt=""></div>
+    <div class="wash"></div>
+  </div>
+
+  <header class="mast wrap">
+    <a class="signature" aria-label="Abubakar Mohamed, home" href="#top"><img alt="" src="media/monogram.svg" width="52" height="29"></a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="name">
+      <div class="lead">
+        <h1 id="name">Abubakar <em>Mohamed</em></h1>
+        <p>I’m Abu, a Python developer studying Computer Science &amp; Mathematics at Loughborough. I’m looking for a software engineering placement or internship.</p>
+        <div class="links introduction">
+          <a class="word" href="https://github.com/Luffyfan789" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.25.77-.55v-2.13c-3.13.69-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.08 1.15A10.7 10.7 0 0 1 12 5.5c.95 0 1.9.13 2.79.38 2.14-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.27-5.13 5.55.4.35.76 1.03.76 2.08v3.72c0 .3.2.65.77.55A11.2 11.2 0 0 0 12 .8Z"/></svg>GitHub</a>
+          <a class="word" href="https://www.linkedin.com/in/abuswe/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.48 2.48 0 1 1 0 4.96 2.48 2.48 0 0 1 0-4.96ZM3 10h4v11H3Zm7 0h3.83v1.5h.05c.53-1 1.84-2.05 3.8-2.05 4.06 0 4.82 2.65 4.82 6.1V21h-4v-4.92c0-1.17-.02-2.68-1.64-2.68-1.64 0-1.89 1.28-1.89 2.6V21H10Z"/></svg>LinkedIn</a>
+        </div>
+      </div>
+      <div class="flight" aria-hidden="true">
+        <div class="swift" data-depth="1.35"><img width="900" height="700" src="media/swallow.svg" fetchpriority="high" alt=""></div>
+      </div>
+    </section>
+
+    <div class="paper">
+      <section class="work wrap" id="work" tabindex="-1" aria-labelledby="work-title">
+        <h2 id="work-title">Selected <em>work</em></h2>
+        <article class="feature payment" aria-labelledby="penny">
+          <div class="copy">
+            <p class="category">Payments <span>Python · FastAPI</span></p>
+            <h3 id="penny">Penny Ledger</h3>
+            <p class="proof">Retry a simulated payment without a second debit.</p>
+            <p>Send 275 pence (£2.75), then choose “Retry transfer”. The API recognises the same request key and returns the original receipt. The double-entry ledger records one payment.</p>
+            <div class="links"><a href="https://luffyfan789.github.io/python-payment-ledger/" target="_blank" rel="noopener noreferrer">Try the demo</a><a href="https://github.com/Luffyfan789/python-payment-ledger" target="_blank" rel="noopener noreferrer" aria-label="Source for Penny Ledger">Source</a></div>
+          </div>
+          <div class="object"><img alt="" loading="lazy" width="700" height="520" src="media/ledger.svg"></div>
+        </article>
+        <article class="feature finance" aria-labelledby="candlune">
+          <div class="copy">
+            <p class="category">Fintech <span>Team project</span></p>
+            <h3 id="candlune">Candlune</h3>
+            <p class="proof">Replay a trading day one candle at a time.</p>
+            <p><strong>300+ registered users and 3 paying customers</strong>, with ongoing real-world usage (December 2026). I helped fix a warning that lingered after a successful journal save and added regression tests for overlapping saves.</p>
+            <div class="links"><a href="https://candlune.com/" target="_blank" rel="noopener noreferrer">Visit Candlune</a></div>
+          </div>
+          <div class="object"><img alt="" loading="lazy" width="700" height="520" src="media/candlune.svg"></div>
+        </article>
+
+        <div class="studies">
+          <article class="study" aria-labelledby="audix">
+            <img src="media/lens.svg" width="160" height="160" loading="lazy" alt="">
+            <h3 id="audix">Audix</h3>
+            <div><p>Find a missing form label down to the line of HTML. This free audit checks a page and its response headers, then explains how to fix each issue.</p>
+              <div class="links"><a href="https://audix-check.vercel.app/" target="_blank" rel="noopener noreferrer">Run an audit</a><a href="https://github.com/Luffyfan789/Audix" target="_blank" rel="noopener noreferrer" aria-label="Source for Audix">Source</a></div>
+            </div>
+          </article>
+          <article class="study" aria-labelledby="radar">
+            <img src="media/radar.svg" width="160" height="160" loading="lazy" alt="">
+            <h3 id="radar">Worktree Radar</h3>
+            <div><p>Which branch is serving port 3001? Trace it to a local Git worktree, see uncommitted changes and check how the branch compares with its upstream.</p>
+              <div class="links"><a href="https://github.com/Luffyfan789/worktree-radar#run-it-locally" target="_blank" rel="noopener noreferrer">Local demo guide</a><a href="https://github.com/Luffyfan789/worktree-radar" target="_blank" rel="noopener noreferrer" aria-label="Source for Worktree Radar">Source</a></div>
+            </div>
+          </article>
+          <article class="study" aria-labelledby="glyphbloom">
+            <img src="media/flower.svg" width="160" height="160" loading="lazy" alt="">
+            <h3 id="glyphbloom">Glyphbloom</h3>
+            <div><p>Turn a name into a 3D flower. Choose from nine varieties, spin the bloom and save a print. The same name and variety always grow the same petals.</p>
+              <div class="links"><a href="https://luffyfan789.github.io/Glyphbloom/" target="_blank" rel="noopener noreferrer">Grow a flower</a><a href="https://github.com/Luffyfan789/Glyphbloom" target="_blank" rel="noopener noreferrer" aria-label="Source for Glyphbloom">Source</a></div>
+            </div>
+          </article>
+          <article class="study" aria-labelledby="peek">
+            <img src="media/gauge.svg" width="160" height="160" loading="lazy" alt="">
+            <h3 id="peek">CodexPeek <em>Community</em></h3>
+            <div><p>Check remaining Codex usage and reset times in the Mac menu bar. This independent edition of <a class="inline" href="https://github.com/20ns/FuelPeek" target="_blank" rel="noopener noreferrer">Navpreet Singh’s MIT-licensed app</a> adds per-account balance notes and an offline demo.</p>
+              <div class="links"><a href="https://github.com/Luffyfan789/CodexPeek/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">Mac release</a><a href="https://github.com/Luffyfan789/CodexPeek" target="_blank" rel="noopener noreferrer" aria-label="Source for CodexPeek Community">Source</a></div>
+            </div>
+          </article>
+          <article class="study" aria-labelledby="techtube">
+            <img src="media/reel.svg" width="160" height="160" loading="lazy" alt="">
+            <h3 id="techtube">TechTube</h3>
+            <div><p>Preview a video script before rendering a single frame. This Python experiment has a dry run that researches a topic and shows the opening lines without uploading anything.</p>
+              <div class="links"><a href="https://github.com/Luffyfan789/YoutubeAutomationTestCase" target="_blank" rel="noopener noreferrer" aria-label="Source for TechTube">Source</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about wrap" id="about" tabindex="-1" aria-labelledby="about-title">
+        <h2 id="about-title">About <em>me</em></h2>
+        <div class="bio">
+          <p class="statement">I like knowing what happens between clicking “Pay” and seeing a receipt.</p>
+          <p>That curiosity led me to build Penny Ledger in Python. I also build tools for problems I run into while coding. Worktree Radar helps me trace a running server back to the Git branch it came from.</p>
+          <p>I study Computer Science &amp; Mathematics at Loughborough University. I expect to graduate in 2028, or 2029 with a placement year. At university, I worked with a team on iBay, a PHP and MySQL marketplace, and built a Java app for managing ticket sales.</p>
+          <h3>Open source</h3>
+          <p>I’ve submitted pull requests to <a class="inline" href="https://github.com/python/typeshed/pull/17547" target="_blank" rel="noopener noreferrer">Python’s typeshed</a> to show the error from the Pyright regression check that failed, and to <a class="inline" href="https://github.com/haseeb786-code/portal-app/pull/185" target="_blank" rel="noopener noreferrer">Portal App</a> to validate phone numbers before sending messages.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="closing wrap" id="contact" tabindex="-1" aria-labelledby="contact-title">
+      <h2 id="contact-title">Get in <em>touch</em></h2>
+      <p>I’d love to hear from teams hiring for a 2027 internship or a year-long placement, especially in payments, fintech or developer tools.</p>
+      <div class="links"><a href="https://www.linkedin.com/in/abuswe/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a><a href="https://github.com/Luffyfan789" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© Abubakar Mohamed</span><a href="#top">Back to top</a></footer>
+</body>
+</html>

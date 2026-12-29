@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none">
+<title>A film reel in blue glass</title>
+<defs>
+ <linearGradient id="l" x1=".1" y1="0" x2=".76" y2=".93">
+  <stop stop-color="#0b355e"/><stop offset=".19" stop-color="#217abc"/><stop offset=".44" stop-color="#78dbf2"/>
+  <stop offset=".61" stop-color="#edffff"/><stop offset=".78" stop-color="#78dbf2"/><stop offset="1" stop-color="#217abc"/>
+ </linearGradient>
+ <linearGradient id="m" x1="0" y1="0" x2=".3" y2="1">
+  <stop stop-color="#edffff"/><stop offset=".15" stop-color="#78dbf2"/><stop offset=".29" stop-color="white"/>
+  <stop offset=".43" stop-color="#217abc"/><stop offset=".6" stop-color="#0b355e"/><stop offset=".86" stop-color="#217abc"/><stop offset="1" stop-color="#78dbf2"/>
+ </linearGradient>
+ <linearGradient id="s" x1=".05" y1=".1" x2=".8" y2=".74">
+  <stop stop-color="#78dbf2"/><stop offset=".24" stop-color="white"/><stop offset=".43" stop-color="#edffff"/>
+  <stop offset=".7" stop-color="#78dbf2"/><stop offset="1" stop-color="#217abc"/>
+ </linearGradient>
+ <linearGradient id="d" x1=".2" y1="0" x2=".7" y2=".92">
+  <stop stop-color="#edffff"/><stop offset=".24" stop-color="#78dbf2"/><stop offset=".52" stop-color="#217abc"/><stop offset="1" stop-color="#0b355e"/>
+ </linearGradient>
+ <radialGradient id="o" cx=".33" cy=".22" r=".86">
+  <stop stop-color="white"/><stop offset=".24" stop-color="#edffff"/><stop offset=".66" stop-color="#78dbf2"/><stop offset="1" stop-color="#217abc"/>
+ </radialGradient>
+ <radialGradient id="shadow"><stop stop-color="#217abc" stop-opacity=".24"/><stop offset="1" stop-color="#78dbf2" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="80" cy="146" rx="60" ry="9" fill="url(#shadow)"/>
+<g transform="translate(78 72) rotate(-19) scale(.87 1)">
+ <path d="M-8 53 Q35 56 64 85 L82 84" stroke="url(#m)" stroke-width="9"/>
+ <path d="M-8 52 Q35 55 64 84 L82 83" stroke="white" stroke-width="3" stroke-dasharray="3 4"/>
+ <circle cx="11" cy="8" r="59" fill="url(#m)"/>
+ <circle r="60" fill="url(#l)" stroke="url(#d)"/>
+ <circle r="56" stroke="url(#s)" stroke-width="3"/>
+ <circle r="51" fill="url(#o)" fill-opacity=".75" stroke="white" stroke-opacity=".8"/>
+ <g fill="url(#m)" stroke="url(#s)" stroke-width="2">
+  <circle cy="-33" r="14"/><circle cx="31.4" cy="-10.2" r="14"/><circle cx="19.4" cy="26.7" r="14"/><circle cx="-19.4" cy="26.7" r="14"/><circle cx="-31.4" cy="-10.2" r="14"/>
+ </g>
+ <circle r="13" fill="url(#d)" stroke="white"/>
+ <circle r="8" fill="url(#o)" stroke="url(#m)"/>
+ <path d="M-51 -22A56 56 0 0 1 18-53" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+</svg>
