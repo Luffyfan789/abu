@@ -27,7 +27,7 @@ Distributed under the SIL Open Font License, version 1.1. The full texts are at
 fonts/instrument-sans-OFL.txt and fonts/instrument-serif-OFL.txt.
 
 Artwork
-The folded AM mark, glass swallow and seven project illustrations are original SVGs created for this portfolio. Early image studies used OpenAI image generation. The delivered illustrations are drawn in SVG. GitHub and LinkedIn marks identify their respective services and are retained from the previous portfolio design.
+The folded AM mark, glass swallow and eight project illustrations are original SVGs created for this portfolio. Early image studies used OpenAI image generation. The delivered illustrations are drawn in SVG. GitHub and LinkedIn marks identify their respective services and are retained from the previous portfolio design.
 
 Project attribution
 Candlune is collaborative work. CodexPeek Community is an independent edition of Navpreet Singh’s MIT-licensed CodexPeek, now FuelPeek.
