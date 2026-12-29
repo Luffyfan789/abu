@@ -129,7 +129,7 @@
         <div class="bio">
           <p class="statement">Candlune is the project I’m proudest of.</p>
           <p>I’m Abu, a Python developer studying Computer Science and Mathematics at Loughborough University. I helped build and launch Candlune, where traders replay past market sessions and review their decisions. As of December 2026, it has 300+ registered users and 3 paying customers.</p>
-          <p>I like working on the details people only notice when they go wrong. If you keep typing while your trading journal saves, you expect every edit to be there when you come back. I wrote regression tests for exactly that case.</p>
+          <p>I used TypeScript and PostgreSQL to enforce Candlune’s daily trade limit across browser tabs. A per-user transaction lock prevents simultaneous saves from exceeding the limit. I made retries idempotent so they return the original trade without counting it twice or overwriting later journal edits.</p>
           <p>I’m looking for a software engineering internship or placement in 2027. I expect to graduate in 2028, or 2029 with a placement year.</p>
           <div class="links"><a href="https://github.com/Luffyfan789/Luffyfan789/blob/main/CONTRIBUTIONS.md" target="_blank" rel="noopener noreferrer">Explore my open-source contributions</a></div>
         </div>
