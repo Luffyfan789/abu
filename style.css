@@ -103,7 +103,6 @@ h3{letter-spacing:-.055em;font-size:clamp(2.45rem,4.3vw,4.5rem)}
 .bio{max-width:39rem}
 .statement{font-size:clamp(1.75rem,2.6vw,2.6rem);line-height:1.18;letter-spacing:-.047em;color:var(--ink);font-weight:465;margin-bottom:1.75rem}
 .bio p+p{margin-top:1.2rem}
-.bio h3{margin:2.5rem 0 .8rem;font-size:1.6rem;letter-spacing:-.04em}
 .closing{padding:clamp(2.5rem,9vh,7rem) 2.25% clamp(7rem,16vh,12rem)}
 .closing p{font-size:clamp(1.25rem,1.8vw,1.62rem);letter-spacing:-.03em;margin-top:1.65rem;max-width:24em;line-height:1.48}
 .closing .links a{font-size:1.08rem}
