@@ -12,246 +12,294 @@
   font-display:swap;
   src:url("fonts/instrument-serif-italic.woff2") format("woff2");
 }
-:root{
-  color-scheme:light;
-  --ink:#101f34;
-  --blue:#123e98;
-  --text:#354760;
-  --light:#53667d;
-  --rule:rgba(30,62,98,.19);
-  --max:81rem;
-  --gutter:clamp(1.5rem,7vw,8rem);
-  --serif:"Instrument Serif","Times New Roman",serif;
-  --body:"Instrument Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+:root {
+  color-scheme: light;
+  --ink: #10223a;
+  --blue: #16489c;
+  --text: #354962;
+  --muted: #53647a;
+  --rule: rgb(42 77 116 / 18%);
+  --body: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --gutter: clamp(1.25rem, 7.2vw, 8rem);
+  --column: 35%;
+  --gap: 5.5%;
+  --arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14' fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11L11 3M3.5 3H11v7.5'/%3E%3C/svg%3E");
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;background:#f4f9ff}
-body{margin:0;font:1rem/1.55 var(--body);color:var(--ink);isolation:isolate;-webkit-font-smoothing:antialiased}
-::selection{background:#c6defe;color:#0c2858}
-h1,h2,h3,p{margin:0}
-h1,h2,h3{font-weight:500;line-height:1.04;text-wrap:balance}
-h1,h2{letter-spacing:-.052em}
-em{font:italic 400 1.13em/.94 var(--serif);letter-spacing:-.04em}
-p{color:var(--text);letter-spacing:-.017em;text-wrap:pretty}
-a{color:inherit;text-decoration:none;touch-action:manipulation}
-a:focus-visible{outline:.16rem solid #104cb6;outline-offset:.32rem;border-radius:2px}
-[tabindex="-1"]:focus{outline:0}
-img,svg{display:block}
-img{max-width:100%;height:auto}
-.wrap{width:min(var(--max),100% - 2 * var(--gutter));margin-inline:auto}
-.skip{position:fixed;top:1rem;left:1rem;z-index:10;background:white;padding:.9rem 1.15rem;transform:translateY(-175%)}
-.skip:focus{transform:none}
 
-/* The camera moves oversized planes. Each layer has room for its full excursion. */
+* {box-sizing: border-box}
+html {background: #f5faff; scroll-behavior: smooth}
+body {
+  margin: 0;
+  font: 1rem/1.56 var(--body);
+  color: var(--ink);
+  isolation: isolate;
+  -webkit-font-smoothing: antialiased;
+}
+::selection {background: #c6defe; color: #0c2858}
+h1, h2, h3, p {margin: 0; overflow-wrap: anywhere}
+h1, h2, h3 {font-weight: 570; line-height: 1.12; letter-spacing: -.038em; text-wrap: balance}
+h2 {font-size: clamp(1.62rem, 2.15vw, 2rem)}
+h3 {font-size: clamp(1.55rem, 2.2vw, 2.05rem)}
+p {color: var(--text); text-wrap: pretty; letter-spacing: -.012em}
+strong {font-weight: 630; color: var(--ink)}
+img, svg {display: block}
+img {max-width: 100%; height: auto}
+a {color: inherit; text-decoration: none; touch-action: manipulation; overflow-wrap: anywhere}
+a:focus-visible {outline: .15rem solid #0956b8; outline-offset: .21rem; border-radius: .1rem}
+[tabindex="-1"]:focus {outline: 0}
+h3[id], section[id] {scroll-margin-top: 1.25rem}
+.wrap {width: min(73rem, 100% - 2 * var(--gutter)); margin-inline: auto}
+.skip {position: fixed; z-index: 5; top: .8rem; left: 1rem; padding: .75rem 1rem; transform: translateY(-185%); background: white}
+.skip:focus {transform: none}
+
+/* The sky moves only with the pointer. */
 .sky,.sky>div,.flight,.swift{pointer-events:none;user-select:none}
 .sky{position:fixed;inset:0;overflow:hidden;z-index:-1;isolation:isolate;background:#8fb4dc}
 .sky>div{position:absolute}
 .sky img{height:100%;width:100%;object-fit:cover}
 .air{inset:-1% -2% -32%;mix-blend-mode:screen;opacity:.9}
 .air img{filter:grayscale(.84) contrast(1.14);object-position:56% 42%}
-.crest{width:86%;right:-24%;bottom:-21%;height:105%;background:#81a9d1;mask-image:linear-gradient(90deg,transparent,#000 40%),linear-gradient(180deg,transparent,#000 19%);mask-composite:intersect}
+.crest{width:86%;right:-24%;bottom:-7%;height:105%;background:#81a9d1;mask-image:linear-gradient(90deg,transparent,#000 40%),linear-gradient(180deg,transparent,#000 19%);mask-composite:intersect}
 .crest img{filter:grayscale(1) contrast(1.6) brightness(1.04);object-position:8% 18%;transform:scaleX(-1);mix-blend-mode:screen}
-.mist{left:-8%;width:111%;height:82%;bottom:-24%;mix-blend-mode:screen;mask-image:linear-gradient(180deg,transparent 7%,#000 62%)}
+.mist{left:-8%;width:111%;height:82%;bottom:-10%;mix-blend-mode:screen;mask-image:linear-gradient(180deg,transparent 7%,#000 62%)}
 .mist img{filter:grayscale(1) contrast(2.6) brightness(.77);object-position:50% 42%}
-.wash{inset:0;background:linear-gradient(95deg,rgba(255,255,255,.81) 1%,rgba(255,255,255,.55) 29%,rgba(255,255,255,.1) 70%),linear-gradient(0deg,rgba(255,255,255,.6),transparent 20%,transparent 64%,rgba(255,255,255,.5))}
+.wash{inset:0;background:linear-gradient(95deg,rgba(255,255,255,.81) 1%,rgba(255,255,255,.55) 29%,rgba(255,255,255,.22) 70%),linear-gradient(0deg,rgba(255,255,255,.6),transparent 20%,transparent 64%,rgba(255,255,255,.5))}
 
-/* Above the clouds */
-.mast,.mast nav,.links,.word,footer,.category{display:flex;align-items:center}
-.mast{position:absolute;inset:clamp(1.75rem,4.7svh,3.6rem) 0 auto;z-index:3;justify-content:space-between}
-.signature,.mast nav a,.links a,footer a{display:inline-flex;align-items:center;min-height:2.75rem}
-.signature img{width:3rem}
-.mast nav{gap:clamp(2rem,3.4vw,3.4rem)}
-.mast nav a,footer a,.word{font-size:1rem;letter-spacing:-.02em;font-weight:520}
-.hero{min-height:max(45rem,100svh);display:flex;align-items:center;position:relative;padding-block:8.6rem;justify-content:space-between}
-.lead{position:relative;z-index:2;width:54%;padding-left:2.6%;padding-bottom:1.25rem}
-h1{font-size:clamp(5.5rem,9.5vw,9rem);line-height:.91;font-weight:505;letter-spacing:-.056em;margin-left:-.04em}
-h1 em{display:block;font-size:1.17em;line-height:.88;letter-spacing:-.048em;padding-right:.1em}
-.lead p{font-size:clamp(1.15rem,1.45vw,1.35rem);line-height:1.47;margin-top:clamp(2rem,4.6vh,3rem);max-width:24em;letter-spacing:-.024em}
-.links{column-gap:1.9rem;row-gap:.5rem;flex-wrap:wrap;margin-top:1.3rem}
-.links a{font-weight:550;font-size:1rem;letter-spacing:-.02em}
-.links a:not(.word),.inline{color:var(--blue);text-decoration-line:underline;text-decoration-thickness:1px;text-underline-offset:.3em;text-decoration-color:rgba(26,73,163,.46);text-decoration-skip-ink:auto}
-.inline{text-underline-offset:.2em}
-.word{gap:.55rem}
-.introduction{column-gap:1.7rem;margin-top:1.2rem}
-.flight{position:absolute;top:49%;right:2%;transform:translateY(-50%);width:43%}
-.swift img{width:100%}
-
-/* The paper fades in over the sky, leaving the cloud edges visible. */
-.paper{position:relative;isolation:isolate;background:linear-gradient(to bottom,transparent 0,rgba(255,255,255,.92) 13rem,rgba(255,255,255,.958) calc(100% - 14rem),transparent 100%)}
-.work{padding:clamp(7rem,15vh,10rem) 2.25% 0}
-h2{font-size:clamp(3.6rem,6.35vw,6.15rem);font-weight:480}
-h2 em{margin-left:.076em;letter-spacing:-.032em}
-.work h2{padding-bottom:clamp(2.15rem,5vw,4rem);border-bottom:1px solid var(--rule)}
-.feature{display:grid;grid-template-columns:1fr 1fr;column-gap:5%;align-items:center;padding-block:clamp(4.6rem,7vw,7rem);border-bottom:1px solid var(--rule)}
-.copy{max-width:29rem}
-.category{column-gap:1rem;flex-wrap:wrap;color:var(--blue);font-size:.93rem;font-weight:560;margin-bottom:1.15rem}
-.category span{font-weight:450;color:var(--light);border-left:1px solid var(--rule);padding-left:1rem}
-h3{letter-spacing:-.055em;font-size:clamp(2.45rem,4.3vw,4.5rem)}
-.copy>p:not(.category,.proof),.study p,.bio>p:not(.statement){font-size:clamp(1.04rem,1.25vw,1.17rem);line-height:1.62}
-.proof{font-size:clamp(1.37rem,1.98vw,1.85rem);line-height:1.3;margin:1.5rem 0 .9rem;letter-spacing:-.035em;color:var(--ink);max-width:21em}
-.object{display:grid;place-items:center}
-.object img{width:100%;max-width:34rem}
-.payment .object{grid-column:1;grid-row:1}
-.payment .copy{grid-column:2;grid-row:1}
-.study{display:grid;grid-template-columns:14% 1fr 47.5%;column-gap:2.8%;align-items:center;padding-block:clamp(3.1rem,5.2vw,5.2rem);border-bottom:1px solid var(--rule)}
-.study>img{width:91%;max-width:8rem;justify-self:start}
-.study h3{font-size:clamp(2rem,3.1vw,3.3rem)}
-.study h3 em{display:block;font-size:1.08em;line-height:1.05}
-.study .links{margin-top:.55rem}
-.study>div{max-width:30rem}
-.about{padding:clamp(6rem,11vw,12rem) 2.25% clamp(9rem,14vw,14rem);display:grid;grid-template-columns:38% 1fr;gap:6%}
-.bio{max-width:39rem}
-.statement{font-size:clamp(1.75rem,2.6vw,2.6rem);line-height:1.18;letter-spacing:-.047em;color:var(--ink);font-weight:465;margin-bottom:1.75rem}
-.bio p+p{margin-top:1.2rem}
-.closing{padding:clamp(2.5rem,9vh,7rem) 2.25% clamp(7rem,16vh,12rem)}
-.closing p{font-size:clamp(1.25rem,1.8vw,1.62rem);letter-spacing:-.03em;margin-top:1.65rem;max-width:24em;line-height:1.48}
-.closing .links a{font-size:1.08rem}
-footer{justify-content:space-between;color:var(--text);padding-block:1.4rem;border-top:1px solid var(--rule);font-size:.94rem;letter-spacing:-.02em}
-footer a{font-size:.94rem}
-@media (hover:hover){
-  a:hover{color:var(--blue)}
-  .links a:not(.word):hover,.inline:hover{text-decoration-color:currentColor;color:#092e78}
+/* Identity and navigation */
+.mast, .mast nav, .signature, .links, .section-title, footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
 }
-@media (prefers-reduced-motion:no-preference){
-  a{transition:color .18s,text-decoration-color .18s}
+.mast, .section-title, footer {justify-content: space-between; gap: .5rem 1rem}
+.mast {padding-block: 1.4rem; border-bottom: 1px solid var(--rule)}
+.signature {gap: .78rem; font-size: 1.13rem; font-weight: 630; letter-spacing: -.035em}
+.signature img {width: 2.35rem}
+.mast nav {gap: 0 clamp(1.5rem, 3vw, 2.5rem)}
+.mast nav a, .links a, .section-title a, footer a, .signature {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  min-width: 0;
 }
-@media (max-width:64rem){
-  :root{--gutter:5.5vw}
-  .lead{padding-left:0}
-  .lead p{max-width:21em}
-  .work,.closing,.about{padding-inline:0}
-  .flight{right:0}
-  .study{grid-template-columns:13% 1fr 46%}
+.mast nav a, .links a, .section-title a, footer a {
+  font-size: .98rem;
+  font-weight: 560;
+  letter-spacing: -.017em;
 }
-@media (max-width:47.5rem){
-  :root{--gutter:clamp(1.35rem,6.5vw,3.5rem)}
-  .mast{top:1.25rem}
-  .mast nav{gap:clamp(1.25rem,5.7vw,2rem)}
-  .mast nav a,.links a{font-size:.97rem}
-  .signature img{width:2.55rem}
-  .hero{min-height:max(43rem,100svh);flex-direction:column;align-items:start;justify-content:center;padding:7.5rem 0 4.65rem;gap:clamp(.65rem,2.8svh,1.75rem)}
-  .lead{width:100%;padding:0}
-  h1{font-size:clamp(3.8rem,18.2vw,6.8rem);letter-spacing:-.052em;line-height:.93}
-  h1 em{font-size:1.15em}
-  .lead p{margin-top:1.5rem;font-size:clamp(1.05rem,4.3vw,1.2rem);max-width:23em}
-  .introduction{margin-top:.6rem;column-gap:1.35rem}
-  .flight{position:relative;inset:auto;width:min(72%,21rem,43svh);transform:none;align-self:end;margin-right:3%}
-  .air{inset:0 0 -23%}
-  .air img{object-position:47% center}
-  .crest{height:64%;width:124%;right:-23%;bottom:-2%}
-  .mist{width:135%;left:-22%;height:55%;bottom:-14%}
-  .wash{background:linear-gradient(145deg,rgba(255,255,255,.82),rgba(255,255,255,.61) 39%,transparent 73%),linear-gradient(0deg,rgba(255,255,255,.58),transparent 26%)}
-  .paper{background:linear-gradient(to bottom,transparent,rgba(255,255,255,.97) 8rem,rgba(255,255,255,.98) calc(100% - 9rem),transparent)}
-  .work{padding-top:6rem}
-  h2{font-size:clamp(2.9rem,12vw,4.75rem)}
-  .work h2{padding-bottom:2rem}
-  .feature{grid-template-columns:1fr;gap:1rem;padding-block:3.3rem 2.4rem}
-  .feature .copy,.feature .object{grid-column:auto;grid-row:auto}
-  .object img{width:min(90%,24rem)}
-  .category{font-size:.91rem;margin-bottom:.8rem}
-  h3{font-size:clamp(2.25rem,9vw,3.5rem)}
-  .proof{margin-top:1rem}
-  .copy .links{margin-top:.7rem}
-  .study{grid-template-columns:4.5rem 1fr;gap:1.1rem 1.25rem;padding-block:2.65rem 2.2rem}
-  .study>div{grid-column:1 / -1}
-  .study h3{font-size:clamp(1.9rem,7.6vw,2.6rem)}
-  .study img{width:100%}
-  .about{grid-template-columns:1fr;gap:2.2rem;padding-block:5.5rem 9rem}
-  .closing{padding-block:3.25rem 6rem}
-  .closing .links{gap:.4rem 1.5rem}
-  .closing .links a{font-size:1rem}
-  footer,footer a{font-size:.88rem}
+.links {gap: 0 1.35rem}
+.links a, .section-title a, .compact p a {color: var(--blue)}
+.links a:first-child:not(.word)::after, .section-title a::after {
+  content: "";
+  flex: 0 0 auto;
+  width: .86em;
+  height: .86em;
+  margin-left: .27em;
+  background: currentColor;
+  -webkit-mask: var(--arrow) center / contain no-repeat;
+  mask: var(--arrow) center / contain no-repeat;
 }
-@media (max-width:24rem){
-  .mast nav{gap:1.05rem}
-  .hero{padding-top:6.45rem;gap:.55rem}
-  .flight{width:66%}
-  .study{grid-template-columns:3.7rem 1fr;column-gap:1rem}
-}
-@media (max-width:30rem) and (max-height:43rem){
-  .hero{min-height:100svh;padding-block:5.8rem 3.95rem;gap:.35rem}
-  .mast{top:.85rem}
-  .lead p{font-size:1rem;margin-top:1.25rem}
-  .flight{width:min(58%,29svh)}
-}
-@media (min-width:47.51rem) and (max-height:46rem){
-  .hero{min-height:max(37rem,100svh);padding-block:7.5rem 6.2rem}
-  h1{font-size:min(9.2vw,16.5svh)}
-  .lead p{margin-top:1.7rem}
-  .flight{width:min(42%,69svh)}
-}
-/* Reflow if the preferred text size outweighs the physical viewport. */
-main{container:page / inline-size}
-.mast{container:mast / inline-size}
-.lead{container-type:inline-size}
-h1{overflow-wrap:normal}
-.feature>*,.study>*,.about>*,.links>*,footer>*{min-width:0}
-p,h2,h3,a,footer{overflow-wrap:anywhere}
-@container (max-width:24rem){
-  h1{font-size:min(22cqi,clamp(3.8rem,18.2vw,6.8rem))}
-}
-@container mast (max-width:16rem){
-  .signature{display:none}
-  .mast nav{width:100%;justify-content:space-between;gap:.15em}
-  .mast nav a{font-size:min(.97rem,9.5cqi)}
-}
-@container page (max-width:19rem){
-  .study{grid-template-columns:1fr;gap:.85rem}
-  .study>img{width:clamp(3.5rem,25cqi,4.5rem)}
-  .study h3,.feature h3{font-size:min(2.3rem,13cqi)}
-  .work h2,.closing h2,.about h2{font-size:min(2.9rem,15cqi)}
-  .category{gap:.35rem}
-  .category span{padding-left:0;border:0}
-  .links,footer{column-gap:.9rem}
-  footer{flex-wrap:wrap}
-}
-@media (min-width:47.51rem){
-  @container page (max-width:47.5rem){
-    .hero{padding-block:6rem 5rem;min-height:100svh;flex-direction:column;align-items:start;gap:1.5rem}
-    .lead{width:100%;padding:0}
-    .flight{position:relative;inset:auto;transform:none;align-self:flex-end;width:min(60%,22rem)}
-    .feature,.about{grid-template-columns:minmax(0,1fr);gap:1.5rem}
-    .feature .copy,.feature .object{grid-column:auto;grid-row:auto}
-    .study{grid-template-columns:18% minmax(0,1fr);gap:1.1rem}
-    .study>div{grid-column:1 / -1}
-    h1{font-size:min(18.5vw,6.8rem)}
+.compact p a {text-decoration: underline; text-underline-offset: .17em}
+@media (hover: hover) {
+  a:not(.signature):hover {
+    color: #0d428d;
+    text-decoration: underline;
+    text-underline-offset: .23em;
+    text-decoration-thickness: 1px;
   }
 }
-@media (max-width:47.5rem){
-  :root{--gutter:clamp(18px,6.5vw,3.5rem)}
-  .feature,.about{grid-template-columns:minmax(0,1fr)}
-  .hero{padding-top:min(7.5rem,34vw)}
+
+/* Keep the first project close to the introduction. */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 29%;
+  gap: 4%;
+  align-items: center;
+  padding-block: clamp(2.2rem, 3.7vw, 3.8rem) clamp(1.65rem, 3.15vw, 3.1rem);
 }
-@media (min-width:30.01rem) and (max-width:47.5rem) and (max-height:30rem){
-  .hero{min-height:0;padding-block:5.8rem 4.7rem}
-  h1{font-size:12vw}
-  .mast{top:.75rem}
-  .lead{width:64%}
-  .lead p{font-size:1rem;margin-top:1.1rem}
-  .flight{position:absolute;width:34%;right:0;top:26%;bottom:auto;margin:0}
+.availability {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  color: var(--blue);
+  font-size: .96rem;
+  font-weight: 560;
 }
-@media (min-width:47.51rem) and (max-height:31rem){
-  .mast{top:.75rem}
-  .hero{min-height:100svh;padding-block:5.5rem 4.6rem}
-  .lead{padding-bottom:0}
-  .lead p{font-size:1rem;max-width:24rem;margin-top:1.25rem}
-  .introduction{margin-top:.6rem}
-  .flight{top:43%}
+.availability::before {content: ""; width: 1.8rem; height: 2px; background: currentColor; flex: none}
+h1 {font-size: clamp(3rem, 6.25vw, 5.75rem); line-height: 1.04; letter-spacing: -.047em; word-spacing: .04em; margin: .78rem 0 1.22rem -.042em}
+.intro {max-width: 35em; font-size: clamp(1.13rem, 1.55vw, 1.38rem); line-height: 1.48; letter-spacing: -.023em}
+.social {margin-top: .98rem; gap: 0 1.65rem}
+.social .word {gap: .55rem; font-size: 1.02rem; color: var(--ink)}
+.social svg {flex-shrink: 0}
+.flight {width: 91%; max-width: 17.5rem; justify-self: center}
+.swift img {width: 100%}
+.paper {background: linear-gradient(transparent, rgb(255 255 255 / 96%) 7rem, rgb(255 255 255 / 99%) calc(100% - 10rem), transparent)}
+
+/* Engineering projects */
+.section-title, .more-title {padding-block: 1.2rem; border-bottom: 1px solid var(--rule)}
+.section-title a {color: #103c86}
+.project, .compact, .split {
+  display: grid;
+  grid-template-columns: minmax(0, var(--column)) minmax(0, 1fr);
+  column-gap: var(--gap);
 }
-@media (max-width:30rem) and (max-height:43rem){
-  .hero{padding-top:5.45rem}
+.project, .compact {
+  --inset: 3.65rem;
+  align-items: start;
+  border-bottom: 1px solid var(--rule);
 }
-@media (max-width:22rem) and (max-height:37rem){
-  .lead p{margin-top:.94rem}
-  .introduction{margin-top:.34rem}
+.project {
+  grid-template-areas: "name detail" "spec detail" "links detail" ". detail";
+  grid-template-rows: auto auto auto 1fr;
+  padding-block: clamp(2.2rem, 3vw, 2.8rem);
 }
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  [data-depth]{transform:none!important}
+.project-name {grid-area: name; position: relative; padding-left: var(--inset)}
+.project-name img {
+  position: absolute;
+  width: calc(var(--inset) - .7rem);
+  height: calc(var(--inset) - .7rem);
+  object-fit: contain;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
 }
-@media (forced-colors:active){
-  .sky{display:none}
-  a{text-decoration:underline}
-  a:focus-visible{outline:2px solid Highlight}
-  .signature{background:white;forced-color-adjust:none}
+.spec, .project .links {padding-left: var(--inset)}
+.spec {grid-area: spec; margin-top: .75rem}
+.spec p {font-size: .98rem}
+.spec .stack {font-size: .93rem; margin-top: .25rem; line-height: 1.5; color: var(--muted); font-weight: 510}
+.project .links {grid-area: links; margin-top: .75rem; column-gap: 1.12rem}
+.detail {grid-area: detail}
+.detail, .bio {font-size: clamp(1.02rem, 1.24vw, 1.12rem); line-height: 1.6}
+.summary {color: var(--ink); font-size: clamp(1.19rem, 1.55vw, 1.42rem); line-height: 1.38; font-weight: 510; letter-spacing: -.027em}
+.summary + p, .bio p + p {margin-top: .78rem}
+.more-title {margin-top: 2.6rem}
+.compact {
+  --inset: 2.95rem;
+  align-items: center;
+  grid-template-columns: minmax(0, 26%) minmax(0, 1fr) minmax(0, 20%);
+  grid-template-areas: "name text actions";
+  column-gap: 3%;
+  padding-block: 1.5rem;
+}
+.compact h3 {font-size: clamp(1.13rem, 1.55vw, 1.4rem); letter-spacing: -.031em}
+.compact > p {grid-area: text; font-size: 1rem}
+.compact .links {grid-area: actions; justify-content: end; column-gap: 1rem}
+.compact .links a {font-size: .94rem}
+
+/* Background and contact */
+.split {padding-block: clamp(3rem, 5.8vw, 5.4rem)}
+.closing {border-top: 1px solid var(--rule)}
+.closing em {font: italic 400 1.14em/.95 "Instrument Serif", serif}
+.closing p {font-size: clamp(1.18rem, 1.53vw, 1.4rem); letter-spacing: -.023em; line-height: 1.46}
+.closing .links {margin-top: .9rem}
+.closing .links a {color: #103c86}
+footer {padding-block: 1rem; border-top: 1px solid var(--rule); font-size: .95rem; letter-spacing: -.012em}
+
+@media (max-width: 68rem) {
+  :root {--gutter: 5.5vw; --column: 37%; --gap: 4%}
+  .project {--inset: 3.15rem}
+  .project .links {column-gap: .9rem}
+  .compact {grid-template-columns: minmax(0, 29%) minmax(0, 1fr) minmax(0, 21%)}
+  .compact .links {flex-direction: column; align-items: end}
+}
+@media (max-width: 52rem) {
+  .hero {grid-template-columns: 1fr 24%; gap: 3%}
+  .compact {grid-template-columns: minmax(0, 36%) minmax(0, 1fr); grid-template-areas: "name text" "actions text" ". text"}
+  .compact .links {padding-left: var(--inset); flex-flow: row wrap; justify-content: flex-start; margin-top: .35rem}
+}
+@media (max-width: 47.5rem) {
+  :root {--gutter: clamp(1.25rem, 6vw, 2.75rem)}
+  .mast {padding-block: .9rem; row-gap: 0}
+  .signature {font-size: 1.01rem; gap: .55rem}
+  .signature img {width: 2rem}
+  .mast nav {column-gap: 1.1rem}
+  .mast nav a {font-size: .94rem}
+  .hero {display: block; position: relative; padding-block: 2.15rem 1.8rem}
+  .lead {position: relative; z-index: 1}
+  .availability {font-size: .9rem; gap: .52rem}
+  .availability::before {width: 1.2rem}
+  h1 {font-size: clamp(2.32rem, 9.55vw, 3.65rem); margin-block: .8rem 1rem}
+  .intro {font-size: 1.09rem; max-width: 29em}
+  .flight {position: absolute; width: min(21vw, 5.65rem); right: 0; bottom: .88rem}
+  .social {column-gap: 1.25rem; margin-top: .75rem; padding-right: 25%}
+  .social .word {font-size: .97rem}
+  .crest {height: 80%; width: 120%; right: -30%; bottom: -9%}
+  .mist {width: 132%; left: -15%; height: 65%}
+  .wash {background: linear-gradient(150deg, rgb(255 255 255 / 89%), rgb(255 255 255 / 63%) 47%, rgb(255 255 255 / 15%) 83%)}
+  .paper {background: linear-gradient(transparent, rgb(255 255 255 / 98%) 6rem, white calc(100% - 13rem), transparent)}
+  .section-title {gap: .25rem 1rem; padding-block: .8rem}
+  .section-title a {font-size: .94rem}
+  .project, .compact {grid-template-columns: minmax(0, 1fr); --inset: 3rem}
+  .project {grid-template-areas: "name" "spec" "detail" "links"; grid-template-rows: auto; padding-block: 2rem 1.3rem}
+  .spec, .project .links, .compact .links {padding-left: 0}
+  .spec {margin-top: .9rem}
+  .spec .stack {margin-top: .1rem}
+  .detail {margin-top: 1.1rem}
+  .project .links {margin-top: .45rem; column-gap: 1.4rem}
+  .more-title {margin-top: 1.6rem}
+  .compact {grid-template-areas: "name" "text" "actions"; --inset: 2.6rem; padding-block: 1.7rem 1rem}
+  .compact h3 {font-size: 1.29rem}
+  .compact > p {margin-top: .83rem}
+  .compact .links {align-items: center; column-gap: 1.3rem}
+  .split {grid-template-columns: minmax(0, 1fr); gap: 1.35rem; padding-block: 2.7rem}
+  footer {font-size: .91rem; column-gap: 1rem}
+}
+@media (max-width: 26rem) {
+  .mast {column-gap: .65rem}
+  .signature {font-size: .92rem; gap: .36rem}
+  .signature img {width: 1.7rem}
+  .mast nav {column-gap: .78rem}
+  .mast nav a {font-size: .88rem}
+  .section-title {display: block}
+  .section-title a {min-height: 2.5rem}
+}
+@media (max-width: 22.9rem) {
+  .mast nav {width: 100%; justify-content: space-between}
+  .mast {padding-bottom: .3rem}
+  .availability::before {display: none}
+  .social {padding-right: 19%}
+  .flight {width: 18vw}
+}
+/* Reflow when text is enlarged independently of the viewport. */
+.mast {container: mast / inline-size}
+main {container: page / inline-size}
+@container mast (max-width: 18rem) {
+  .mast nav {width: 100%; justify-content: space-between; column-gap: .45rem}
+  .mast nav a {font-size: min(10cqi, .94rem)}
+  .signature img {width: min(10cqi, 2rem)}
+}
+@container page (max-width: 24rem) {
+  .flight {width: min(21cqi, 5.65rem)}
+  .availability::before {display: none}
+  h1 {font-size: min(10.1cqi, 2.5rem)}
+}
+@container page (max-width: 19rem) {
+  .flight {display: none}
+  .social {padding-right: 0}
+  .project, .compact {--inset: 0rem}
+  .project-name img {display: none}
+  .project-name h3 {font-size: min(10cqi, 1.5rem)}
+  h1 {font-size: 15cqi}
+  h2 {font-size: min(11cqi, 1.65rem)}
+}
+@media (min-width: 47.51rem) {
+  @container page (max-width: 43rem) {
+    .hero {grid-template-columns: minmax(0, 1fr)}
+    .flight {display: none}
+    .project, .compact, .split {grid-template-columns: minmax(0, 1fr); row-gap: .8rem}
+    .project {grid-template-areas: "name" "spec" "detail" "links"; grid-template-rows: auto}
+    .compact {grid-template-areas: "name" "text" "actions"}
+    .spec, .project .links, .compact .links {margin-top: 0; padding-left: 0}
+    .compact .links {flex-flow: row wrap; justify-content: start}
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {scroll-behavior: auto}
+  [data-depth] {transform: none !important}
+}
+@media (forced-colors: active) {
+  .sky {display: none}
+  a {text-decoration: underline}
+  a:focus-visible {outline: 2px solid Highlight}
+  .signature {background: white; forced-color-adjust: none}
 }
